@@ -5,11 +5,13 @@ public class Aluno {
     private byte idade;
     private static long contador=0;
     private long id;
+    private String serieDoAluno;
+    private char turmaDoAluno;
     private double notaPrimeiraUnidade;
     private double notaSegundaUnidade;
     private double notaTerceiraUnidade;
 
-    public Aluno(String nome, byte idade, double notaPrimeiraUnidade, double notaSegundaUnidade, double notaTerceiraUnidade) {
+    public Aluno(String nome, byte idade,double notaPrimeiraUnidade, double notaSegundaUnidade, double notaTerceiraUnidade, String serieDoAluno, char turmaDoAluno) {
         this.nome = nome;
         this.idade = idade;
         contador++;
@@ -17,6 +19,8 @@ public class Aluno {
         this.notaPrimeiraUnidade = notaPrimeiraUnidade;
         this.notaSegundaUnidade = notaSegundaUnidade;
         this.notaTerceiraUnidade = notaTerceiraUnidade;
+        this.serieDoAluno = serieDoAluno;
+        this.turmaDoAluno = turmaDoAluno;
     }
 
     public String getNome() {
@@ -49,9 +53,11 @@ public class Aluno {
                 "nome='" + nome + '\'' +
                 ", idade=" + idade +
                 ", id=" + id +
-                ", notaPrimeiraUnidade=" + notaPrimeiraUnidade +
-                ", notaSegundaUnidade=" + notaSegundaUnidade +
-                ", notaTerceiraUnidade=" + notaTerceiraUnidade +
+                ", serie Do Aluno='" + serieDoAluno + '\'' +
+                ", turma Do Aluno=" + turmaDoAluno +
+                ", nota da Primeira Unidade=" + notaPrimeiraUnidade +
+                ", nota da Segunda Unidade=" + notaSegundaUnidade +
+                ", nota da Terceira Unidade=" + notaTerceiraUnidade +
                 '}';
     }
 }

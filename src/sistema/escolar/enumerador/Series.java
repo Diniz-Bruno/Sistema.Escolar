@@ -1,22 +1,24 @@
 package sistema.escolar.enumerador;
 
 public enum Series {
-    PRIMEIRO(1),
-    SEGUNDO(2),
-    TERCEIRO(3),
-    QUARTO(4),
-    QUINTO(5),
-    SEXTO(6),
-    SETIMO(7),
-    OITAVO(8),
-    NONO(9),
-    PRIMEIRO_DO_ENSINO_MEDIO(10),
-    SEGUNDO_DO_ENSINO_MEDIO(11),
-    TERCEIRO_DO_ENSINO_MEDIO(12);
+    PRIMEIRO(1,"Primeiro ano do fundamental"),
+    SEGUNDO(2,"Segundo ano do fundamental"),
+    TERCEIRO(3,"Terceiro ano do fundamental"),
+    QUARTO(4,"Quarto ano do fundamental"),
+    QUINTO(5,"Quinto ano do fundamental"),
+    SEXTO(6,"Sexto ano do fundamental"),
+    SETIMO(7,"Setimo ano do fundamental"),
+    OITAVO(8,"Oitavo ano do fundamental"),
+    NONO(9,"Nono ano do fundamental"),
+    PRIMEIRO_DO_ENSINO_MEDIO(10,"Primeiro ano do ensino medio"),
+    SEGUNDO_DO_ENSINO_MEDIO(11,"Segundo ano do ensino medio"),
+    TERCEIRO_DO_ENSINO_MEDIO(12,"Terceiro ano do ensino medio");
 
-    public int ano;
+    public final int ano;
+    public final String nome;
 
-    Series(int ano) {
+    Series(int ano, String nome) {
         this.ano = ano;
+        this.nome=nome;
     }
 }

@@ -25,6 +25,7 @@ public class Main {
                     System.out.println("em qual serie irá acrescentar?");
                     serie=input.nextInt();
                     input.nextLine();
+                    serie-=1;
                     System.out.println("em qual turma irá acrescentar?");
                     turma=input.next().charAt(0);
                     input.nextLine();
@@ -57,7 +58,12 @@ public class Main {
                     System.out.println("em qual id ira calcular a media?");
                     id=input.nextLong();
                     input.nextLine();
-                    System.out.println("media sera: "+SALESIANO.media(id));
+                    double media=SALESIANO.media(id);
+                    if(media>0){
+                        System.out.printf("media sera: %.2f%n",media);
+                    }else{
+                        System.out.println("ID não encontrado");
+                    }
                     eleContinou=true;
                     break;
                 case 4:
